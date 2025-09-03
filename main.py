@@ -1,6 +1,9 @@
-idade = int (input())
+num = int(input())
 
-if idade < 19:
-    print('menor de idade')
-else:
-    print('maior de idade')
+def idade(num):
+    if num < 18:
+        print("Menor de idade")
+    else:
+        print('menor idade')
+
+print(idade(num))
